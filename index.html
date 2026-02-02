@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Travel | Explore the World</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .carousel-item { height: 450px; position: relative; }
+    .carousel-item img { height: 100%; width: 100%; object-fit: cover; animation: zoomIn 8s ease forwards; }
+    .carousel-item::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.35); z-index: 1; }
+
+    .navbar { animation: slideDown 0.8s ease forwards; }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(1); }
+      to { transform: scale(1.08); }
+    }
+
+    .card { transition: transform 0.35s ease, box-shadow 0.35s ease; border-radius: 12px; }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 18px 35px rgba(0,0,0,0.18); }
+    .card img { transition: transform 0.4s ease; border-top-left-radius: 12px; border-top-right-radius: 12px; }
+    .card:hover img { transform: scale(1.05); }
+
+    .btn { transition: all 0.3s ease; }
+    .btn:hover { transform: translateY(-2px); }
+
+    .fade-in { opacity: 0; transform: translateY(25px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .fade-in.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="International.jpg" alt="logo" width="80">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <!-- ✅ FIXED HERE -->
+        <li class="nav-item"><a class="nav-link" href="#contact-us">Contact us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div id="carouselExampleIndicators" class="carousel slide fade-in" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-indicators">
+    <button data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+    <button data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active"><img src="coastal.webp" class="d-block w-100"></div>
+    <div class="carousel-item"><img src="Water fall.jpeg" class="d-block w-100"></div>
+    <div class="carousel-item"><img src="River.jpeg" class="d-block w-100"></div>
+    <div class="carousel-item"><img src="Light House.jpeg" class="d-block w-100"></div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- HERO -->
+<h1 class="text-center p-5 mt-5 fade-in">Tour Canada Today!</h1>
+
+<div class="bg-dark-subtle p-5 text-center fade-in">
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <button class="btn btn-primary btn-lg">Book your trip now</button>
+</div>
+
+<!-- DESTINATIONS -->
+<h2 id="destinations" class="fs-1 p-5 mt-5 text-center fw-bold fade-in">Popular Destinations</h2>
+
+<div class="container-fluid px-5 fade-in">
+  <div class="d-flex gap-4 flex-nowrap overflow-auto pb-3">
+
+    <div class="card" style="width:18rem">
+      <img src="Canada.jpeg" class="card-img-top">
+      <div class="card-body d-flex flex-column">
+        <h5>Canada</h5>
+        <p>Beautiful landscapes and cities.</p>
+        <a class="btn btn-primary mt-auto">See details</a>
+      </div>
+    </div>
+
+    <div class="card" style="width:18rem">
+      <img src="germany.jpeg" class="card-img-top">
+      <div class="card-body d-flex flex-column">
+        <h5>Germany</h5>
+        <p>Historic towns and culture.</p>
+        <a class="btn btn-primary mt-auto">See details</a>
+      </div>
+    </div>
+
+    <div class="card" style="width:18rem">
+      <img src="London.jpeg" class="card-img-top">
+      <div class="card-body d-flex flex-column">
+        <h5>London</h5>
+        <p>Iconic landmarks and city life.</p>
+        <a class="btn btn-primary mt-auto">See details</a>
+      </div>
+    </div>
+
+    <div class="card" style="width:18rem">
+      <img src="Veatnam.jpeg" class="card-img-top">
+      <div class="card-body d-flex flex-column">
+        <h5>Vietnam</h5>
+        <p>Nature, culture, and food.</p>
+        <a class="btn btn-primary mt-auto">See details</a>
+      </div>
+    </div>
+
+    <div class="card" style="width:18rem">
+      <img src="japan.jpeg" class="card-img-top">
+      <div class="card-body d-flex flex-column">
+        <h5>Japan</h5>
+        <p>Tradition meets modern life.</p>
+        <a class="btn btn-primary mt-auto">See details</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<h2 id="about" class="fs-1 p-5 mt-5 mb-4 text-center fade-in">ABOUT US</h2>
+
+<div class="container fade-in">
+  <div class="row g-4">
+
+    <div class="col-md-6">
+      <div class="bg-dark text-white p-4 text-center rounded">
+        <h4>OUR MISSION</h4>
+        <p>
+          To help people explore the world with confidence by providing
+          curated destinations and simple travel planning.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="bg-dark text-white p-4 text-center rounded">
+        <h4>DESTINATIONS</h4>
+        <p>
+          From peaceful landscapes to vibrant cities, we bring together
+          popular spots and hidden gems.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="bg-dark text-white p-4 text-center rounded">
+        <h4>EXPERIENCE</h4>
+        <p>
+          We focus on stress-free, meaningful travel experiences that
+          turn trips into memories.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="bg-dark text-white p-4 text-center rounded">
+        <h4>TRUST & QUALITY</h4>
+        <p>
+          Quality information, reliable planning, and traveler satisfaction
+          are our top priorities.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PRICING -->
+<h2 id="pricing" class="fs-1 p-5 mt-5 text-center fade-in">
+  TRAVEL PACKAGES
+</h2>
+
+<p class="text-center text-muted mb-5 fade-in">
+  Choose a package that fits your journey
+</p>
+
+<div class="container fade-in">
+  <div class="row g-4 justify-content-center">
+
+    <!-- BASIC -->
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h4 class="fw-bold mb-3">Basic</h4>
+          <h2 class="text-primary mb-3">$299</h2>
+          <p class="text-muted">Perfect for short trips</p>
+          <ul class="list-unstyled mb-4">
+            <li>✔ Destination guide</li>
+            <li>✔ Travel tips</li>
+            <li>✔ Email support</li>
+          </ul>
+          <a class="btn btn-outline-primary">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- STANDARD -->
+    <div class="col-md-4">
+      <div class="card text-center h-100 border-primary">
+        <div class="card-body">
+          <h4 class="fw-bold mb-3">Standard</h4>
+          <h2 class="text-primary mb-3">$599</h2>
+          <p class="text-muted">Best for explorers</p>
+          <ul class="list-unstyled mb-4">
+            <li>✔ Custom itinerary</li>
+            <li>✔ Hotel suggestions</li>
+            <li>✔ Priority support</li>
+          </ul>
+          <a class="btn btn-primary">Most Popular</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PREMIUM -->
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h4 class="fw-bold mb-3">Premium</h4>
+          <h2 class="text-primary mb-3">$999</h2>
+          <p class="text-muted">Luxury travel experience</p>
+          <ul class="list-unstyled mb-4">
+            <li>✔ Full travel planning</li>
+            <li>✔ Luxury stays</li>
+            <li>✔ 24/7 assistance</li>
+          </ul>
+          <a class="btn btn-outline-primary">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- CONTACT -->
+<h2 id="contact-us" class="fs-1 p-5 mt-5 text-center fade-in">
+  CONTACT
+</h2>
+
+<p class="text-center fs-5 fade-in">
+  Feel free to reach out at
+</p>
+
+<p class="text-center fade-in">
+  <a href="mailto:nandhagoaplb13@gmail.com"
+     class="fs-4 fw-semibold text-decoration-none text-primary">
+    nandhagoaplb13@gmail.com
+  </a>
+</p>
+
+<script>
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(e=>e.isIntersecting && e.target.classList.add("show"))
+  },{threshold:0.2});
+  document.querySelectorAll(".fade-in").forEach(el=>observer.observe(el));
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
